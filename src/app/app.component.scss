@@ -1,0 +1,18 @@
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-main {
+  flex: 1;
+}
+
+.site-header {
+  position: relative;
+}
+
+.nav-desktop a.active {
+  color: var(--text);
+  text-decoration: none;
+}

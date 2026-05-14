@@ -1,0 +1,68 @@
+.hero-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.hero-biryani {
+  margin: 0;
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: 0 28px 64px rgba(0, 0, 0, 0.45);
+  background: var(--surface);
+}
+
+.hero-biryani img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1000 / 559;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-biryani figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 1rem 1.1rem 1.1rem;
+  background: linear-gradient(to top, rgba(15, 20, 18, 0.92) 0%, rgba(15, 20, 18, 0.4) 55%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.hero-biryani-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--text);
+  letter-spacing: 0.01em;
+}
+
+.hero-biryani-note {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.hero-card-compact {
+  padding: 1.15rem 1.35rem;
+}
+
+.hero-card-compact h2 {
+  font-size: 1.05rem;
+}
+
+.hero-picks-tip {
+  margin-top: 0.85rem;
+  margin-bottom: 0;
+}
+
+@media (max-width: 900px) {
+  .hero-aside {
+    max-width: 520px;
+    margin-inline: auto;
+  }
+}

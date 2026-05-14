@@ -1,0 +1,23 @@
+<div class="wrap">
+  <header class="page-title">
+    <h1>Table QR</h1>
+    <p>
+      In production, the QR encodes your live URL - for example
+      <code>https://restaurant.com/menu</code> (or this app's route <code>/menu</code>).
+    </p>
+  </header>
+  <section class="section" style="padding-top: 0">
+    <div class="qr-box">
+      <p class="note note-intro">
+        Put a PNG in <code>public/qr-menu.png</code> and replace this box with an
+        <code>&lt;img&gt;</code> when ready.
+      </p>
+      <div class="qr-placeholder" role="img" aria-label="Placeholder for QR code">
+        Generate QR in Canva or qr.io and drop the PNG in public/
+      </div>
+      <p class="note note-outro">
+        <a class="btn btn-primary" routerLink="/menu">Open menu (QR target)</a>
+      </p>
+    </div>
+  </section>
+</div>

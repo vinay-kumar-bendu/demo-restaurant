@@ -1,0 +1,71 @@
+<div class="app-shell">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" routerLink="/" (click)="closeNav()">Demo <span>Restaurant</span></a>
+      <button
+        class="nav-toggle"
+        type="button"
+        (click)="toggleNav()"
+        [attr.aria-expanded]="navOpen"
+        aria-controls="site-nav"
+      >
+        Menu
+      </button>
+      <nav
+        id="site-nav"
+        class="nav-desktop"
+        [class.is-open]="navOpen"
+        aria-label="Main"
+        (click)="closeNav()"
+      >
+        <a
+          routerLink="/"
+          routerLinkActive="active"
+          [routerLinkActiveOptions]="{ exact: true }"
+          #homeLink="routerLinkActive"
+          [attr.aria-current]="homeLink.isActive ? 'page' : null"
+          >Home</a
+        >
+        <a routerLink="/about" routerLinkActive="active" #aboutLink="routerLinkActive" [attr.aria-current]="aboutLink.isActive ? 'page' : null"
+          >About</a
+        >
+        <a
+          routerLink="/achievements"
+          routerLinkActive="active"
+          #achLink="routerLinkActive"
+          [attr.aria-current]="achLink.isActive ? 'page' : null"
+          >Achievements</a
+        >
+        <a
+          routerLink="/franchises"
+          routerLinkActive="active"
+          #frLink="routerLinkActive"
+          [attr.aria-current]="frLink.isActive ? 'page' : null"
+          >Franchises</a
+        >
+        <a routerLink="/menu" routerLinkActive="active" #menuLink="routerLinkActive" [attr.aria-current]="menuLink.isActive ? 'page' : null"
+          >Menu</a
+        >
+        <a
+          routerLink="/contact"
+          routerLinkActive="active"
+          #contactLink="routerLinkActive"
+          [attr.aria-current]="contactLink.isActive ? 'page' : null"
+          >Contact</a
+        >
+        <a routerLink="/qr" routerLinkActive="active" #qrLink="routerLinkActive" [attr.aria-current]="qrLink.isActive ? 'page' : null">QR</a>
+      </nav>
+    </div>
+  </header>
+  <main class="app-main">
+    <router-outlet />
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; {{ currentYear }} Demo Restaurant (demo). All rights reserved.</span>
+      <span
+        ><a routerLink="/menu">Menu</a> &middot; <a routerLink="/contact">Contact</a></span
+      >
+    </div>
+  </footer>
+</div>
